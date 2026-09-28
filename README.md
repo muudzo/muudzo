@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Tatenda Nyemudzo — a tech-driven problem solver passionate about building solutions that make a real impact. I’m big on innovation, learning, and using technology to connect people, communities, and opportunities.<br><br>💻 What I’m working on:<br>MooMetrics – a farm management platform helping farmers digitize their operations, improve productivity, and attract investment.<br><br>Zippie – a financial solution designed to simplify payments and strengthen Zimbabwe’s financial ecosystem.<br><br>Escape Room Challenge – a gamified learning project that turns education into an interactive, problem-solving adventure.<br><br>I’m always exploring new technologies that blend creativity, business, and sustainability — building tools that solve real problems.<br><br>💡 Always learning. Always building. Always improving.
+Hi, I’m Tatenda Nyemudzo — a tech-driven problem solver passionate about building solutions that make a real impact. I’m big on innovation, learning, and using technology to connect people, communities, and opportunities.<br><br>💡 Always learning. Always building. Always improving.
 
 
 ## 🌐 Socials:
